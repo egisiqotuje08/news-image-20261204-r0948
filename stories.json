@@ -1,0 +1,162 @@
+{
+ "also": [
+  "Chess title Game 9: Sindarov leads Gukesh 5-3",
+  "Gambia vote eve: Barrow seeks a third term",
+  "John Bolton sentenced in Maryland court",
+  "ICC: Duterte trial reaches day five",
+  "Rubio meets UK, French, German aides",
+  "Hanukkah: first candle lit at sundown",
+  "South Africa storm warnings in 8 provinces",
+  "Seoul cuts Yoon drone-case term to 23 years",
+  "Woolworths fined over illusory discounts",
+  "COSAFA U-17 opens in Maputo",
+  "U-17 World Cup R16: Japan vs Colombia",
+  "Bangladesh urges India Ganga talks",
+  "Kampala bids farewell to Chameleone",
+  "Mercosur summit opens in Montevideo",
+  "Maori word kaitakitanga wins NZ word vote",
+  "Trump urges grid builds for AI power"
+ ],
+ "date": "Friday 4 December 2026",
+ "datecheck": [
+  "Bitcoin 14% plunge - 3 Dec",
+  "Darfur drone strike on aid guesthouse - 3 Dec",
+  "Gonzalez lands in Caracas - 3 Dec",
+  "WMO El Nino update - 3 Dec",
+  "Warren Buffett dies - 1 Dec",
+  "Huang Senate hearing - 3 Dec",
+  "Turkey M5.4 earthquake - 3 Dec",
+  "England flu figures first reported - 3 Dec"
+ ],
+ "stories": [
+  {
+   "badge": "OFFICIAL",
+   "fact": "Day of mourning for 13 killed in Russian strikes of 2-3 Dec; flags at half-mast, entertainment banned. Evening ballistic attack kills 2 more.",
+   "head": "KYIV MOURNS ITS DEAD",
+   "n": 1,
+   "scene": "kyiv",
+   "src": "Kyiv City Admin / UN HRMMU",
+   "tier": "lead",
+   "utc": "00:00",
+   "why": "Europe's war reaches a capital's shops and opera house."
+  },
+  {
+   "badge": "CONFIRMED",
+   "fact": "RBI surprise +50bp hike, 5.50% to 6.00%, as inflation tops 6%; markets expected +25bp.",
+   "head": "INDIA JACKS RATES TO 6.00%",
+   "n": 2,
+   "scene": "bank",
+   "src": "RBI / WSJ / FXStreet",
+   "tier": "lead",
+   "utc": "04:30",
+   "why": "Borrowing costs jump across the world's fastest large economy."
+  },
+  {
+   "badge": "CLAIM",
+   "fact": "Tehran claims more tankers hit sea mines in Hormuz. No independent confirmation.",
+   "head": "IRAN: MORE TANKERS MINED",
+   "n": 3,
+   "scene": "ship",
+   "src": "Iranian statement",
+   "tier": "lead",
+   "utc": "06:00",
+   "why": "A claim alone can move oil and shipping insurance."
+  },
+  {
+   "badge": "OFFICIAL",
+   "fact": "Police ledger: 62 dead, 39 in Wamena.",
+   "head": "PAPUA: 62 DEAD COUNTED",
+   "n": 4,
+   "scene": "island",
+   "tier": "mid"
+  },
+  {
+   "badge": "CONFIRMED",
+   "fact": "41.7C at Sydney Airport; total fire bans.",
+   "head": "SYDNEY BAKES AT 41.7C",
+   "n": 5,
+   "scene": "sun",
+   "tier": "mid"
+  },
+  {
+   "badge": "CONFIRMED",
+   "fact": "Payrolls -6,000 vs +90,000 forecast; jobless 4.0%.",
+   "head": "US JOBS: -6,000",
+   "n": 6,
+   "scene": "chart",
+   "tier": "mid"
+  },
+  {
+   "badge": "OFFICIAL",
+   "fact": "Missile intercepted over Riyadh, 2nd night.",
+   "head": "SAUDIS DOWN HOUTHI MISSILE",
+   "n": 7,
+   "scene": "missile",
+   "tier": "mid"
+  },
+  {
+   "badge": "CONFIRMED",
+   "fact": "24-hour strike halts trains and flights.",
+   "head": "ITALY STOPS FOR A DAY",
+   "n": 8,
+   "scene": "train",
+   "tier": "mid"
+  },
+  {
+   "badge": "OFFICIAL",
+   "fact": "Kim returns from China state visit by train.",
+   "head": "KIM HOME BY TRAIN",
+   "n": 9,
+   "scene": "train",
+   "tier": "mid"
+  },
+  {
+   "badge": "CONFIRMED",
+   "fact": "Sara Duterte testifies at her impeachment trial.",
+   "head": "DUTERTE TAKES THE STAND",
+   "n": 10,
+   "scene": "gavel",
+   "tier": "mid"
+  },
+  {
+   "badge": "REPORTED",
+   "fact": "Revenue ~20% under target; AI stocks slide.",
+   "head": "OPENAI MISSES ITS GOAL",
+   "n": 11,
+   "scene": "chip",
+   "tier": "mid"
+  },
+  {
+   "badge": "CONFIRMED",
+   "fact": "+21% off November low, then -5% in a day.",
+   "head": "KOSPI WHIPLASH",
+   "n": 12,
+   "scene": "chart",
+   "tier": "mid"
+  },
+  {
+   "badge": "CONFIRMED",
+   "fact": "SpaceX launch at 20:02 UTC.",
+   "head": "FALCON 9 LIFTS OFF",
+   "n": 13,
+   "scene": "rocket",
+   "tier": "mid"
+  },
+  {
+   "badge": "OFFICIAL",
+   "fact": "Nine travellers killed in north-east Nigeria.",
+   "head": "BOKO HARAM KILLS NINE",
+   "n": 14,
+   "scene": "road",
+   "tier": "mid"
+  },
+  {
+   "badge": "REPORTED",
+   "fact": "Extreme weather cost Europe EUR112bn in 2026.",
+   "head": "EUROPE'S EUR112BN WEATHER BILL",
+   "n": 15,
+   "scene": "storm",
+   "tier": "mid"
+  }
+ ]
+}
