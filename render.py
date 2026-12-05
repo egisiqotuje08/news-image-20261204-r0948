@@ -140,15 +140,19 @@ d.rectangle([0, 166, W, 194], fill=(232, 226, 208))
 tl = "00:00 Kyiv mourning  |  04:30 RBI 6.00%  |  06:00 Hormuz claim  |  13:30 US payrolls  |  20:02 Falcon 9  |  sundown Hanukkah candle"
 d.text((14, 173), tl, font=f(13), fill=INK)
 
+KICK = {1: "UKRAINE - WAR", 2: "INDIA - ECONOMY", 3: "IRAN - STRAIT OF HORMUZ", 4: "INDONESIA - PAPUA", 5: "AUSTRALIA - WEATHER", 6: "UNITED STATES - JOBS", 7: "SAUDI ARABIA - YEMEN", 8: "ITALY - LABOUR", 9: "N. KOREA - CHINA", 10: "PHILIPPINES - POLITICS", 11: "UNITED STATES - TECH", 12: "S. KOREA - MARKETS", 13: "SPACE - FLORIDA", 14: "NIGERIA - SECURITY", 15: "EUROPE - CLIMATE"}
+SRC = {4: "Police ledger", 5: "BoM - Reuters", 6: "BLS", 7: "Saudi coalition", 8: "Transport Ministry", 9: "KCNA", 10: "Philstar", 11: "WSJ", 12: "Yonhap", 13: "SpaceX", 14: "Nigeria police", 15: "EEA report"}
+
 # ---- LEAD CARDS ----
 leads = [s for s in S["stories"] if s["tier"] == "lead"]
 for i, s in enumerate(leads):
     x = 10 + i * 338; y = 200; w = 328; h = 232
     d.rounded_rectangle([x, y, x + w, y + h], 8, fill=(255, 255, 255), outline=(190, 180, 160))
-    scene(s["scene"], x + 8, y + 8, w - 16, 86)
+    scene(s["scene"], x + 8, y + 8, w - 16, 80)
     d.ellipse([x + 12, y + 12, x + 34, y + 34], fill=RED)
     d.text((x + 18, y + 15), str(s["n"]), font=f(13), fill=(255, 255, 255))
-    yy = y + 100
+    d.text((x + 9, y + 92), KICK[s["n"]], font=f(11), fill=RED)
+    yy = y + 106
     for ln in wrap(s["head"], f(19), w - 18)[:2]:
         d.text((x + 9, yy), ln, font=f(19), fill=INK); yy += 22
     for ln in wrap(s["fact"], f(12, False), w - 18)[:3]:
@@ -167,25 +171,42 @@ for i, s in enumerate(mids):
     scene(s["scene"], x + 6, y + 6, 74, 56)
     d.ellipse([x + 8, y + 8, x + 26, y + 26], fill=NAVY)
     d.text((x + 13, y + 10), str(s["n"]), font=f(11), fill=(255, 255, 255))
-    yy = y + 6
+    d.text((x + 86, y + 5), KICK[s["n"]], font=f(9), fill=RED)
+    yy = y + 17
     for ln in wrap(s["head"], f(13), w - 90)[:3]:
         d.text((x + 86, yy), ln, font=f(13), fill=INK); yy += 15
     fy = y + 64
-    for ln in wrap(s["fact"], f(10, False), w - 100)[:2]:
+    for ln in wrap(s["fact"], f(10, False), w - 14)[:1]:
         d.text((x + 8, fy), ln, font=f(10, False), fill=(60, 60, 65)); fy += 12
+    d.text((x + 8, y + h - 16), SRC[s["n"]], font=f(9, False), fill=(130, 130, 130))
     badge(x + w - 96, y + h - 20, s["badge"])
 
 # ---- MAP + ALSO ----
 y0 = 772
-d.rectangle([0, y0, W, y0 + 44], fill=NAVY)
-d.text((14, y0 + 3), "WHERE IT HAPPENED:  1 Kyiv  2 Mumbai  3 Hormuz  4 Papua  5 Sydney  6 Washington  7 Riyadh  8 Rome", font=f(12), fill=(255, 255, 255))
-d.text((14, y0 + 23), "9 Pyongyang  10 Manila  11 San Francisco  12 Seoul  13 Florida  14 Nigeria  15 Brussels", font=f(12), fill=(250, 205, 60))
-d.rectangle([0, y0 + 44, W, y0 + 66], fill=(232, 226, 208))
-d.text((14, y0 + 49), "ALSO ON FRIDAY 4 DECEMBER", font=f(13), fill=INK)
-ay = y0 + 72
+d.rectangle([0, y0, W, y0 + 26], fill=NAVY)
+d.text((14, y0 + 5), "WHERE IT HAPPENED - PINS 1-15 MATCH THE CARDS ABOVE", font=f(13), fill=(255, 255, 255))
+# world map panel (stylised continents, pins numbered to cards)
+mx, my, mw, mh = 10, y0 + 32, 330, 118
+d.rounded_rectangle([mx, my, mx + mw, my + mh], 6, fill=(214, 226, 232), outline=(150, 160, 170))
+land = (196, 178, 140)
+d.polygon([(mx+18,my+22),(mx+78,my+14),(mx+92,my+38),(mx+70,my+52),(mx+40,my+50),(mx+20,my+40)], fill=land)  # N America
+d.polygon([(mx+62,my+58),(mx+84,my+56),(mx+80,my+92),(mx+64,my+104),(mx+56,my+78)], fill=land)  # S America
+d.polygon([(mx+150,my+18),(mx+196,my+12),(mx+206,my+30),(mx+178,my+40),(mx+154,my+34)], fill=land)  # Europe
+d.polygon([(mx+158,my+44),(mx+196,my+42),(mx+192,my+78),(mx+172,my+92),(mx+158,my+68)], fill=land)  # Africa
+d.polygon([(mx+208,my+16),(mx+300,my+12),(mx+312,my+42),(mx+262,my+58),(mx+216,my+44)], fill=land)  # Asia
+d.polygon([(mx+268,my+72),(mx+306,my+70),(mx+304,my+96),(mx+272,my+94)], fill=land)  # Australia
+pins = {1:(188,26),2:(244,44),3:(214,38),4:(300,66),5:(296,86),6:(52,34),7:(206,40),8:(172,30),9:(282,30),10:(292,52),11:(30,32),12:(288,32),13:(70,44),14:(176,58),15:(180,24)}
+for n,(px,py) in pins.items():
+    d.ellipse([mx+px-7,my+py-7,mx+px+7,my+py+7], fill=RED, outline=(255,255,255))
+    d.text((mx+px-3,my+py-5), str(n), font=f(9), fill=(255,255,255))
+d.text((mx+8, my+mh-24), "1 Kyiv 2 Mumbai 3 Hormuz 4 Papua 5 Sydney 6 Washington 7 Riyadh 8 Rome", font=f(8, False), fill=(60,60,70))
+d.text((mx+8, my+mh-13), "9 Pyongyang 10 Manila 11 SF 12 Seoul 13 Florida 14 Nigeria 15 Brussels", font=f(8, False), fill=(60,60,70))
+d.rectangle([352, y0 + 32, W - 10, y0 + 54], fill=(232, 226, 208))
+d.text((360, y0 + 36), "ALSO ON FRIDAY 4 DECEMBER", font=f(13), fill=INK)
+ay = y0 + 60
 for i, t in enumerate(S["also"]):
     col = i % 2; row = i // 2
-    d.text((14 + col * 510, ay + row * 16), "- " + t, font=f(12, False), fill=INK)
+    d.text((360 + col * 330, ay + row * 15), "- " + t, font=f(11, False), fill=INK)
 
 # ---- DATE CHECK FOOTER ----
 fy = 962
