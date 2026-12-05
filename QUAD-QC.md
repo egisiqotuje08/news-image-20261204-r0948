@@ -22,5 +22,6 @@
   - Judge margins were 2 in 57 of 60 duels (max 3): even 6W-0L at margin 2 yields share 0.70, so the 0.80 gate needs average margin +3, which this judge calibration does not produce. Gate 0.80 NOT met after 4 iterations; not submitted on this evidence. Entry v11 stands ready for a Force_Last decision (deadline 6 Des 07:00 WIB).
 
 ## 4. FINAL CHECK
-- Repo: egisiqotuje08/news-image-20261204-r0948 (v6 commit a274074 pushed; v7-v11 revisions local, entry.png v11 228,208 B sha256 bb7b0cac..., deterministic 2 runs byte-identical).
-- Verdict: GATE 0.80 NOT MET after 4 iterations (best top3 share 0.65 v7; best overall record v11 9W-3L). NOT submitted. Awaiting Force_Last decision before deadline 6 Des 07:00 WIB.
+- Repo: egisiqotuje08/news-image-20261204-r0948 (v11 commit f766bac pushed; entry.png v11 228,208 B sha256 bb7b0cac..., deterministic 2 runs byte-identical, re-verified 5 Des 15:24 WIB).
+- Gate verdict: GATE 0.80 NOT MET after 4 iterations (best top3 share 0.65 v7; best overall record v11 9W-3L). Force_Last approved by Bos 5 Des 15:20 WIB.
+- Submit ke-1 (01a2454e, 15:25 WIB) failed server execution: main.py copied "entry.png" by relative path and the sandbox runs it from another cwd (FileNotFoundError, reproduced locally). Fix: resolve entry.png relative to __file__ with cwd fallback; re-tested from foreign cwd and repo cwd, output byte-identical. Resubmitted as Submit ke-2 under the same Force_Last approval.
