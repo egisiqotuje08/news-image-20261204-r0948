@@ -1,44 +1,108 @@
 {
- "also": [
-  "Chess title Game 9: Sindarov leads Gukesh 5-3",
-  "Gambia vote eve: Barrow seeks a third term",
-  "John Bolton sentenced in Maryland court",
-  "ICC: Duterte trial reaches day five",
-  "Rubio meets UK, French, German aides",
-  "Hanukkah: first candle lit at sundown",
-  "South Africa storm warnings in 8 provinces",
-  "Seoul cuts Yoon drone-case term to 23 years",
-  "Woolworths fined over illusory discounts",
-  "COSAFA U-17 opens in Maputo",
-  "U-17 World Cup R16: Japan vs Colombia",
-  "Bangladesh urges India Ganga talks",
-  "Kampala bids farewell to Chameleone",
-  "Mercosur summit opens in Montevideo",
-  "Maori word kaitakitanga wins NZ word vote",
-  "Trump urges grid builds for AI power"
+ "also2": [
+  [
+   "CHESS",
+   "World title Game 9: Sindarov leads 5-3",
+   "TODAY"
+  ],
+  [
+   "GAMBIA",
+   "Vote eve: Barrow seeks a third term",
+   "TODAY"
+  ],
+  [
+   "US",
+   "John Bolton sentenced in Maryland",
+   "OFFICIAL"
+  ],
+  [
+   "ICC",
+   "Rodrigo Duterte trial reaches day five",
+   "CONFIRMED"
+  ],
+  [
+   "US",
+   "Rubio meets UK, French, German aides",
+   "CONFIRMED"
+  ],
+  [
+   "FAITH",
+   "Hanukkah: first candle lit at sundown",
+   "TODAY"
+  ],
+  [
+   "S. AFRICA",
+   "Storm warnings in 8 provinces",
+   "OFFICIAL"
+  ],
+  [
+   "S. KOREA",
+   "Yoon drone-case term cut to 23 years",
+   "OFFICIAL"
+  ],
+  [
+   "AUSTRALIA",
+   "Woolworths fined for fake discounts",
+   "OFFICIAL"
+  ],
+  [
+   "FOOTBALL",
+   "COSAFA U-17 opens in Maputo",
+   "TODAY"
+  ],
+  [
+   "FOOTBALL",
+   "U-17 WC R16: Japan vs Colombia",
+   "TODAY"
+  ],
+  [
+   "BANGLADESH",
+   "Urges India Ganga talks",
+   "CONFIRMED"
+  ],
+  [
+   "UGANDA",
+   "Kampala bids farewell to Chameleone",
+   "CONFIRMED"
+  ],
+  [
+   "SPACE",
+   "Falcon 9 launched 20:02 UTC",
+   "CONFIRMED"
+  ],
+  [
+   "N. ZEALAND",
+   "Kaitakitanga wins NZ word vote",
+   "CONFIRMED"
+  ],
+  [
+   "US",
+   "Trump urges grid builds for AI power",
+   "CONFIRMED"
+  ]
  ],
  "date": "Friday 4 December 2026",
  "datecheck": [
-  "Bitcoin 14% plunge - 3 Dec",
-  "Darfur drone strike on aid guesthouse - 3 Dec",
-  "Gonzalez lands in Caracas - 3 Dec",
-  "WMO El Nino update - 3 Dec",
-  "Warren Buffett dies - 1 Dec",
-  "Huang Senate hearing - 3 Dec",
-  "Turkey M5.4 earthquake - 3 Dec",
-  "England flu figures first reported - 3 Dec"
+  "Bitcoin 14% plunge 3 Dec",
+  "Darfur drone strike 3 Dec",
+  "Gonzalez lands Caracas 3 Dec",
+  "WMO El Nino update 3 Dec",
+  "Nepal 3,915 missing list 3 Dec",
+  "Huang Senate hearing 3 Dec",
+  "Turkey M5.4 quake 3 Dec",
+  "England flu figures 3 Dec"
  ],
  "stories": [
   {
    "badge": "OFFICIAL",
-   "fact": "Day of mourning for 13 killed in Russian strikes of 2-3 Dec; flags at half-mast, entertainment banned. Evening ballistic attack kills 2 more.",
-   "head": "KYIV MOURNS ITS DEAD",
+   "fact": "4 Dec: flags half-mast, entertainment banned, for 13 killed in 2-3 Dec strikes. Evening strike kills 2 more.",
+   "head": "KYIV HOLDS DAY OF MOURNING",
    "n": 1,
    "scene": "kyiv",
-   "src": "Kyiv City Admin / UN HRMMU",
+   "src": "Kyiv City Admin / Reuters / UN HRMMU",
    "tier": "lead",
    "utc": "00:00",
-   "why": "Europe's war reaches a capital's shops and opera house."
+   "why": "Zelenskyy presses allies for air-defence interceptors as strikes reach the capital."
   },
   {
    "badge": "CONFIRMED",
@@ -53,107 +117,107 @@
   },
   {
    "badge": "CLAIM",
-   "fact": "Tehran claims more tankers hit sea mines in Hormuz. No independent confirmation.",
-   "head": "IRAN: MORE TANKERS MINED",
+   "fact": "Tehran says more tankers hit sea mines in Hormuz. No independent confirmation.",
+   "head": "IRAN CLAIMS TANKERS MINED",
    "n": 3,
    "scene": "ship",
-   "src": "Iranian statement",
+   "src": "IRGC via Al Jazeera / CBS",
    "tier": "lead",
    "utc": "06:00",
    "why": "A claim alone can move oil and shipping insurance."
   },
   {
    "badge": "OFFICIAL",
-   "fact": "Police ledger: 62 dead, 39 in Wamena.",
-   "head": "PAPUA: 62 DEAD COUNTED",
+   "fact": "Police ledger counts 62 dead, 39 of them in Wamena.",
+   "head": "Papua toll reaches 62 dead",
    "n": 4,
    "scene": "island",
    "tier": "mid"
   },
   {
    "badge": "CONFIRMED",
-   "fact": "41.7C at Sydney Airport; total fire bans.",
-   "head": "SYDNEY BAKES AT 41.7C",
+   "fact": "41.7C at Sydney Airport by 2pm; total fire bans in force.",
+   "head": "Sydney bakes at 41.7C",
    "n": 5,
    "scene": "sun",
    "tier": "mid"
   },
   {
    "badge": "CONFIRMED",
-   "fact": "Payrolls -6,000 vs +90,000 forecast; jobless 4.0%.",
-   "head": "US JOBS: -6,000",
+   "fact": "Payrolls fell 6,000 vs +90,000 forecast; jobless rate 4.0%.",
+   "head": "US payrolls shrink by 6,000",
    "n": 6,
-   "scene": "chart",
+   "scene": "jobs",
    "tier": "mid"
   },
   {
    "badge": "OFFICIAL",
-   "fact": "Missile intercepted over Riyadh, 2nd night.",
-   "head": "SAUDIS DOWN HOUTHI MISSILE",
+   "fact": "Houthi missile intercepted over Riyadh, second night running.",
+   "head": "Saudi defences down missile",
    "n": 7,
    "scene": "missile",
    "tier": "mid"
   },
   {
    "badge": "CONFIRMED",
-   "fact": "24-hour strike halts trains and flights.",
-   "head": "ITALY STOPS FOR A DAY",
+   "fact": "24-hour general strike halts trains and flights across Italy.",
+   "head": "24-hour strike stops trains",
    "n": 8,
-   "scene": "train",
+   "scene": "strike",
    "tier": "mid"
   },
   {
    "badge": "OFFICIAL",
-   "fact": "Kim returns from China state visit by train.",
-   "head": "KIM HOME BY TRAIN",
+   "fact": "Kim returns by train from his first state visit to China.",
+   "head": "Kim back home by train",
    "n": 9,
    "scene": "train",
    "tier": "mid"
   },
   {
    "badge": "CONFIRMED",
-   "fact": "Sara Duterte testifies at her impeachment trial.",
-   "head": "DUTERTE TAKES THE STAND",
+   "fact": "Sara Duterte testifies at her own impeachment trial, day five.",
+   "head": "Sara Duterte takes the stand",
    "n": 10,
    "scene": "gavel",
    "tier": "mid"
   },
   {
    "badge": "REPORTED",
-   "fact": "Revenue ~20% under target; AI stocks slide.",
-   "head": "OPENAI MISSES ITS GOAL",
+   "fact": "Revenue runs about 20% under target; AI stocks slide.",
+   "head": "AI stocks slide on OpenAI miss",
    "n": 11,
    "scene": "chip",
    "tier": "mid"
   },
   {
    "badge": "CONFIRMED",
-   "fact": "+21% off November low, then -5% in a day.",
-   "head": "KOSPI WHIPLASH",
+   "fact": "Up 21% from November low, then closes down 5% same day.",
+   "head": "Kospi soars, then tumbles",
    "n": 12,
    "scene": "chart",
    "tier": "mid"
   },
   {
-   "badge": "CONFIRMED",
-   "fact": "SpaceX launch at 20:02 UTC.",
-   "head": "FALCON 9 LIFTS OFF",
+   "badge": "TODAY",
+   "fact": "Lula and Milei meet as the South American bloc opens its summit.",
+   "head": "Mercosur summit opens in Montevideo",
    "n": 13,
-   "scene": "rocket",
+   "scene": "summit",
    "tier": "mid"
   },
   {
    "badge": "OFFICIAL",
-   "fact": "Nine travellers killed in north-east Nigeria.",
-   "head": "BOKO HARAM KILLS NINE",
+   "fact": "Nine travellers killed by Boko Haram in north-east Nigeria.",
+   "head": "Boko Haram kills nine travellers",
    "n": 14,
    "scene": "road",
    "tier": "mid"
   },
   {
    "badge": "REPORTED",
-   "fact": "Extreme weather cost Europe EUR112bn in 2026.",
-   "head": "EUROPE'S EUR112BN WEATHER BILL",
+   "fact": "EEA report puts 2026 extreme-weather cost at EUR112bn.",
+   "head": "Europe's EUR112bn weather bill",
    "n": 15,
    "scene": "storm",
    "tier": "mid"

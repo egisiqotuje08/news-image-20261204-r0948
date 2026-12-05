@@ -18,7 +18,7 @@ Kyiv mourning: 3 sumber (Kyiv City Admin via reflect.ee, UN HRMMU via situ.news,
 
 ## Win strategy per kriteria
 1. Date raksasa di header + timeline UTC + DATE CHECK strip eksplisit memisahkan event 1/3 Dec.
-2. 34 stories, 6 benua: Eropa, Asia, Oseania, Amerika, Afrika, Timur Tengah; bidang perang/ekonomi/iklim/politik/olahraga/sains.
+2. 31 stories, 6 benua: Eropa, Asia, Oseania, Amerika, Afrika, Timur Tengah; bidang perang/ekonomi/iklim/politik/olahraga/sains.
 3. Tiap kartu: ilustrasi adegan ber-shading + headline besar + fakta 1-2 baris + badge. Font mid >=13px, headline >=17px.
 4. Badge CONFIRMED/OFFICIAL/CLAIM/REPORTED; klaim Iran dilabel CLAIM, tidak disajikan sebagai fakta.
 5. Grid bersih, palet navy/krem, target 200-280KB (< #1 315KB untuk tie-break), legibel 300px.
